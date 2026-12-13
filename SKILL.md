@@ -61,6 +61,8 @@ document:
 # Document title
 ```
 
-## Decision records
+## Architecture registers
 
-The ADR format is defined separately by [kiao-adr](../kiao-adr/SKILL.md).
+Use [code-adjacent-architecture](https://github.com/kiao-lp/skill-code-adjacent-architecture/blob/main/SKILL.md)
+for the record fields in decisions, principles, and global constraints. Those fields live
+alongside the `document` block, which describes the Markdown document's publication and role.
